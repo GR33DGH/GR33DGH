@@ -16,7 +16,9 @@
 - **Certificates:** CAE (C1), Google Cybersecurity Professional, Security+ and CCNA (in progress)
 
 ---
-
+## Capture the Flag competitions:
+- **AGH zeroday ctf - Advanced Category: 12 of **
+- ?**CSChronosCTF
 ## Projects - Most of Projects - Access available upon private request.
 - **[Crypto-CPP]([link](https://github.com/OliwierFi/Skaner-Podatno-ci-API-C-))** - Implementation of cryptographic algorithms in C++.
 - **[Honeypot] (Linux based honeypot, SIEMM/SOC Homelab) - with implementation of Wazuh Agent.** (to update)

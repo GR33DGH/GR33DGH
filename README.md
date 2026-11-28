@@ -1,6 +1,6 @@
 # Oliwier Fijałkowski
-** Cryptology & Cybersecurity Student @ WAT** 
-** Intrested in Ai implementation and develpoment**
+**Cryptology & Cybersecurity Student @ WAT** 
+**Intrested in Ai implementation and develpoment**
 
 ---
 
@@ -19,10 +19,10 @@
 
 ## Projects - Most of Projects - Access available upon private request.
 - **[Crypto-CPP]([link](https://github.com/OliwierFi/Skaner-Podatno-ci-API-C-))** - Implementation of cryptographic algorithms in C++.
-- **[Honeypot] (Linux based honeypot, SIEMM/SOC Homelab) - with implementation of Wazuh Agent. (to update)
-- **[CTF - writeups] (to update)
-- **[Chosen Cryptology Protocols] (to)
-- **
+- **[Honeypot] (Linux based honeypot, SIEMM/SOC Homelab) - with implementation of Wazuh Agent.** (to update)
+- **[CTF - writeups] (to update)**
+- **[Chosen Cryptology Protocols]**(Access available upon private request)
+- **[CISCO PACKET-TRACER LABS]** - raport of prepareing networs for small enterpise
 
 
 ---
